@@ -1,0 +1,116 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+.page {
+  max-width: 375px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.case-label {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.main-title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.photo {
+  width: 100%;
+  height: auto;
+  margin: 12px 0 20px;
+  border-radius: 4px;
+}
+
+.footer {
+  padding: 40px 0 20px;
+  text-align: center;
+  background: #f7f5f5;
+    box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.06);
+      border-top: 1px solid #eee;
+}
+
+
+.footer-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.footer-phone,
+.footer-email {
+  font-size: 16px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.footer-icons {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.icon-wrap {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s;
+  background: #fff;
+}
+
+.icon-wrap:hover {
+  border-color: #000;
+  transform: scale(1.05);
+}
+
+.icon-wrap img {
+  width: 22px;
+  height: 22px;
+}
+
+.copyright {
+  font-size: 14px;
+  color: #666;
+  margin-top: 20px;
+  line-height: 1.4;
+}
